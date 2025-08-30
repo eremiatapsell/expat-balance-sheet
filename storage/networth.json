@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "base_currency": "AED",
+    "days_year": 365,
+    "locations": [],
+    "last_fx_refresh": "2025-08-30 20:32:02"
+  },
+  "exchange_rates": {
+    "AED": 1.0,
+    "USD": 1.0,
+    "EUR": 1.0,
+    "GBP": 1.0,
+    "INR": 1.0,
+    "CAD": 1.0,
+    "AUD": 1.0,
+    "SGD": 1.0,
+    "CHF": 1.0,
+    "JPY": 1.0,
+    "HKD": 1.0,
+    "CNY": 1.0,
+    "ZAR": 1.0,
+    "BTC": 399263.0,
+    "ETH": 16018.22,
+    "USDT": 3.67,
+    "USDC": 3.67,
+    "BNB": 3147.94,
+    "XRP": 10.31,
+    "ADA": 3.02,
+    "DOGE": 0.790492,
+    "SOL": 734.92,
+    "TRX": 1.24
+  },
+  "assets": [
+    {
+      "name": "",
+      "location": "",
+      "category": "Cash",
+      "currency": "AED",
+      "amount": 0.0,
+      "owner": "",
+      "notes": ""
+    }
+  ],
+  "liabilities": [
+    {
+      "name": "",
+      "location": "",
+      "category": "Credit Cards",
+      "currency": "AED",
+      "amount": 0.0,
+      "owner": "",
+      "notes": ""
+    }
+  ]
+}

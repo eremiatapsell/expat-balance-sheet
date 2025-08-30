@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "base_currency": "AED",
+    "days_year": 365,
+    "locations": [
+      "HSBC HK",
+      "Revolut",
+      "Interactive Brokers",
+      "Binance",
+      "Ledger",
+      "Cash - Home"
+    ]
+  },
+  "exchange_rates": {
+    "AED": 1.0,
+    "USD": 3.6725,
+    "EUR": 4.0,
+    "BTC": 250000.0,
+    "ETH": 15000.0
+  },
+  "assets": [
+    {
+      "name": "Checking",
+      "location": "HSBC HK",
+      "category": "Bank Deposits",
+      "currency": "HKD",
+      "amount": 80000,
+      "owner": "Me",
+      "notes": ""
+    },
+    {
+      "name": "Brokerage",
+      "location": "Interactive Brokers",
+      "category": "Brokerage",
+      "currency": "USD",
+      "amount": 12000,
+      "owner": "Me",
+      "notes": "Index funds"
+    },
+    {
+      "name": "Cold Wallet",
+      "location": "Ledger",
+      "category": "Crypto",
+      "currency": "BTC",
+      "amount": 0.5,
+      "owner": "Me",
+      "notes": ""
+    }
+  ],
+  "liabilities": [
+    {
+      "name": "Credit Card A",
+      "location": "HSBC HK",
+      "category": "Credit Cards",
+      "currency": "HKD",
+      "amount": 3000,
+      "owner": "Me",
+      "notes": ""
+    }
+  ]
+}
